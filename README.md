@@ -73,7 +73,8 @@
 ## 🏆 Awards
 
 - **제21회 이과대학 재학생 연구 프로젝트 경진대회** · 뉴스 속 가격, 믿어도 될까? (대상)
-- **BITAmin 데이터분석 학회 Conference** · 지방소멸대응기금 AI 코파일럿 (최우수상)
+- **BITAmin 데이터분석 학회 Winter Conference** · 동네 돌봄 지도 (최우수상)
+- **BITAmin 데이터분석 학회 Summer Conference** · 지방소멸대응기금 AI 코파일럿 (최우수상)
 
 <br/>
 
